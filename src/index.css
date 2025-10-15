@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white font-semibold py-3 px-6 rounded-md transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-surfaceHover border border-border text-text font-semibold py-3 px-6 rounded-md transition-colors duration-200;
+  }
+  
+  .btn-ghost {
+    @apply hover:bg-surface/50 text-text font-semibold py-3 px-6 rounded-md transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg shadow-card;
+  }
+  
+  .card-hover {
+    @apply hover:shadow-cardHover transition-shadow duration-300;
+  }
+  
+  .nft-border-common {
+    @apply border-nftCommon;
+  }
+  
+  .nft-border-rare {
+    @apply border-nftRare shadow-glow;
+  }
+  
+  .nft-border-epic {
+    @apply border-nftEpic shadow-glow;
+  }
+  
+  .nft-border-legendary {
+    @apply border-nftLegendary shadow-glow animate-glow;
+  }
+}
